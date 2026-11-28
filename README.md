@@ -13,7 +13,7 @@
 
 ```yaml
 name: "Ellis Mackness"
-located_in: ('South Coast', 'United Kingdom')
+located_in: ('Manchester', 'United Kingdom')
 
 education = {
   "location": "University of Exeter",
